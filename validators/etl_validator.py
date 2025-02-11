@@ -202,3 +202,4 @@ class ETLValidator:
             print(f"\n  Report saved: {output_path}")
 
         return report
+# row count
