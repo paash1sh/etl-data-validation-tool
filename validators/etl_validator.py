@@ -203,3 +203,4 @@ class ETLValidator:
 
         return report
 # row count
+# columns nulls
