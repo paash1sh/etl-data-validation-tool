@@ -205,3 +205,4 @@ class ETLValidator:
 # row count
 # columns nulls
 # aggregates
+# integrity
