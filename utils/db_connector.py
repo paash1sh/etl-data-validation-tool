@@ -62,3 +62,4 @@ def compare_table_counts(source_conn, target_conn, tables):
         print(f"{table:<35} {src:>10} {tgt:>10} {icon:>8}")
         results.append({"table": table, "source": src, "target": tgt, "match": match})
     return results
+# db connector
