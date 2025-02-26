@@ -94,3 +94,4 @@ class TestReferentialIntegrity:
         assert result["passed"] is False
         assert result["missing_keys_count"] == 2
 # tests
+# float fix
