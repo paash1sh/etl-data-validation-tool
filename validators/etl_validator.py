@@ -206,3 +206,4 @@ class ETLValidator:
 # columns nulls
 # aggregates
 # integrity
+# report
